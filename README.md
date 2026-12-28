@@ -1,6 +1,9 @@
 
 # Online Banking Full Stack Project Frontent Readme File
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 This is a full-stack project. You can access the backend details of the project from the link below. At this point, we will focus on the frontend.
 
 Java Spring Online Banking Rest Api [Java Spring Rest API]( https://github.com/Berko01/Advanced-Backend-Project-With-Java-Spring-Online-Banking-Rest-Api)
